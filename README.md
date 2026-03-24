@@ -1,10 +1,10 @@
-# 🚀 Publisher-Subscriber Messaging System
+#  Publisher-Subscriber Messaging System
 
 A complete implementation of a **Publisher-Subscriber (Pub-Sub) messaging system** in C using TCP socket programming, with a Python visualizer and comprehensive technical documentation.
 
 ---
 
-## 📌 Quick Overview
+##  Quick Overview
 
 This project demonstrates a distributed messaging system where:
 - **Brokers** manage message routing based on topic subscriptions  
@@ -20,7 +20,7 @@ This project demonstrates a distributed messaging system where:
 
 ---
 
-##🎯 Topic Subscriptions & Permissions
+## Topic Subscriptions & Permissions
 
 ### Publisher → Topic Permissions
 ```
@@ -37,7 +37,7 @@ SUB3:  receives sports ✓, weather ✗, technology ✓
 
 ---
 
-## 🛠️ Prerequisites & Installation
+##  Prerequisites & Installation
 
 ### Check Your System
 
@@ -65,7 +65,7 @@ brew install gcc python3
 
 ---
 
-## 🔨 Compilation
+##  Compilation
 
 ### Option 1: Using Makefile (Recommended)
 ```bash
@@ -103,11 +103,11 @@ gcc -Wall -Wextra -std=c99 -o subscriber.exe subscriber.c
 
 ---
 
-## ▶️ Running the System
+## Running the System
 
 **Important:** Each component must run in its own terminal/command prompt.
 
-### Step 1️⃣: Start Broker (Terminal 1)
+### Step 1: Start Broker (Terminal 1)
 
 **Linux/macOS:**
 ```bash
@@ -127,7 +127,7 @@ broker_server.exe
 
 ---
 
-### Step 2️⃣: Start Subscribers (Terminals 2, 3, 4)
+### Step 2: Start Subscribers (Terminals 2, 3, 4)
 
 **Linux/macOS:**
 ```bash
@@ -154,7 +154,7 @@ subscriber.exe SUB3
 
 ---
 
-### Step 3️⃣: Start Publishers (Terminals 5, 6)
+### Step 3: Start Publishers (Terminals 5, 6)
 
 **Linux/macOS:**
 ```bash
@@ -178,7 +178,7 @@ publisher.exe PUB2
 
 ---
 
-### Step 4️⃣: Start Visualizer (Optional, Terminal 7)
+### Step 4: Start Visualizer (Optional, Terminal 7)
 
 **Linux/macOS:**
 ```bash
@@ -192,7 +192,7 @@ python visualizer.py
 
 ---
 
-## 📊 Message Formats
+##  Message Formats
 
 ### Publish Message (Publisher → Broker)
 ```
@@ -216,7 +216,7 @@ technology:cricket
 
 ---
 
-## ⏰ Publishing Schedule
+##  Publishing Schedule
 
 | Time | Publisher | Topic | Message | Sends To |
 |------|-----------|-------|---------|----------|
@@ -227,7 +227,7 @@ technology:cricket
 
 ---
 
-## 🔄 Example: Message Flow
+##  Example: Message Flow
 
 **When PUB1 publishes "vkohli" to sports:**
 1. Broker receives: `PUB1:sports:vkohli`
@@ -238,7 +238,7 @@ technology:cricket
 
 ---
 
-## 📁 Project Files
+##  Project Files
 
 ```
 pub-sub-messaging-system/
@@ -255,7 +255,7 @@ pub-sub-messaging-system/
 
 ---
 
-## ✅ Verification Checklist
+##  Verification Checklist
 
 - [ ] Broker shows "Server started on port 5000"
 - [ ] All 3 subscribers connect successfully
@@ -267,7 +267,7 @@ pub-sub-messaging-system/
 
 ---
 
-## 🐛 Troubleshooting
+##  Troubleshooting
 
 ### "Connection refused"
 Ensure broker is running in Terminal 1
@@ -314,7 +314,7 @@ brew install python3@3.x
 
 ---
 
-## 🎨 Architecture
+##  Architecture
 
 ```
         BROKER SERVER (port 5000)
@@ -338,7 +338,7 @@ weather          only
 
 ---
 
-## 💡 Key Features
+##  Key Features
 
 ✅ TCP Socket Programming - Persistent connections  
 ✅ poll() Concurrency - Non-blocking multiplexed I/O  
@@ -350,7 +350,7 @@ weather          only
 
 ---
 
-## 📖 For More Details
+##  For More Details
 
 See **report.pdf** for comprehensive technical documentation including:
 - Detailed architecture diagrams
@@ -362,7 +362,7 @@ See **report.pdf** for comprehensive technical documentation including:
 
 ---
 
-## 📝 License
+##  License
 
 Educational purposes only.
 
